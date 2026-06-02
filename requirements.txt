@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+opencv-python
+ultralytics
+requests
+flask
+easyocr
